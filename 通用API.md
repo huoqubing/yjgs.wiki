@@ -1,0 +1,1125 @@
+###### 获取引导页列表
+
+> `/common/getSplashList`
+
+> `POST`
+
+> `{status:0,data:[{id:1,type:'android',picUrl:'http://img.qiniu.com/abXdfj.png',displayOrder:1},{xxx},{xxx}]}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>clientType</td>
+        <td>客户端类型<td>
+        <td>是</td>
+        <td>android/ios6/ios7 等</td>
+    </tr>
+</table>
+
+***
+
+###### 获取注册验证码
+
+> `/common/getRegisterSmsCode`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/(person)个人</td>
+    </tr>
+</table>
+
+***
+
+###### 验证注册验证码
+
+> `通过验证后，会在response的header中写入一token。后续设置密码请求，会传入该token，服务器端会对该token的合法性进行验证`
+
+> `/common/checkRegisterSmsCode`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/(person)个人</td>
+    </tr>
+    <tr>
+        <td>smsCode</td>
+        <td>注册验证码</td>
+        <td>是</td>
+        <td></td>
+    </tr>    
+</table>
+
+***
+
+###### 设置密码
+
+> `/common/setPassword`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/(person)个人</td>
+    </tr>
+    <tr>
+        <td>password</td>
+        <td>密码</td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>    
+</table>
+
+***
+
+###### 登录
+
+> `登录成功后，服务端会生成一token，唯一代表该用户，并把该token写入response的header中。后续请求，会传入该token，服务器端会对该token的合法性进行验证`
+
+> `/common/login`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>    
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/(person)个人</td>
+    </tr>
+    <tr>
+        <td>password</td>
+        <td>加密后的密码</td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>    
+</table>
+
+***
+
+###### 获取找回密码验证码
+
+> `/common/getFindPasswordSmsCode`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>    
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/(person)个人</td>
+    </tr>
+</table>
+
+***
+
+###### 重设密码
+
+> `/common/resetPassword`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>    
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/(person)个人</td>
+    </tr>
+    <tr>
+        <td>smsCode</td>
+        <td>验证码</td>
+        <td>是</td>
+        <td></td>
+    </tr>    
+    <tr>
+        <td>password</td>
+        <td>新密码</td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>    
+</table>
+
+***
+
+###### 获取兼职类型列表
+
+> `/common/getJobTypeList`
+
+> `GET`
+
+> `{status:0,data:[{id:1,name:'保安',code:'BA',color:'yellow'},{id:2,name:'礼仪',code:'LY',color:'red'},{xxx}]}`
+
+***
+
+###### 获取区域列表
+
+> `/common/getRegionList`
+
+> `POST`
+
+> `{status:0,data:[{id:1,name:'江苏',parentId:-1},{xxx},{xxx}]}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>parentId</td>
+        <td>父级id<td>
+        <td>是</td>
+        <td>省级可传-1</td>
+    </tr>
+</table>
+
+***
+
+###### 获取hot城市列表
+
+> `/common/getHotCityList`
+
+> `GET`
+
+> `{status:0,data:[{id:1,name:'苏州',parentId:10},{id:5,name:'北京',parentId:-1},{xxx}]}`
+
+***
+
+###### 签到
+
+> `/common/signIn`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号<td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/(person)个人</td>
+    </tr>
+</table>
+
+***
+
+###### 获取快捷入口列表
+
+> `首页快捷入口，点击后根据code，调用/common/getJobList获取兼职列表`
+
+> `/common/getQuickJobTagList`
+
+> `POST`
+
+> `{status:0,data:[{id:1,code:'student',name:'学生兼职',displayOrder:1,color:'blue',logo:'http://img.qiniu.com/adsfSD.png'},{xxx},{xxx}]}`
+
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号<td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+</table>
+
+***
+
+###### 获取职位类型列表
+
+> `/common/getJobTagList`
+
+> `POST`
+
+> `{status:0,data:[{id:1,code:'student',name:'学生兼职',displayOrder:1,color:'blue',logo:'http://img.qiniu.com/adsfSD.png'},{xxx},{xxx}]}`
+
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号<td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+</table>
+
+***
+
+###### 获取兼职列表
+
+> `/common/getJobList`
+
+> `POST`
+
+> `{status:0,data:[{id:1,title:'急招兼职律师',jobType:{Id:1,name:'礼仪',color:'red'},regionId:1,regionName:'建邺区',endDate:'2015-04-01',readCount:80,salary:'20.5',salaryUnit:'元/时',jobTag:[{id:1,code:'student',name:'学生兼职',color:'blue'},{id:2,code:'society',name:'社会兼职',color:'yellow'}]},{xxx},{xxx}]}`
+
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号<td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>regionId</td>
+        <td>区域</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>jobType</td>
+        <td>类型</td>
+        <td>否</td>
+        <td>保安,礼仪等</td>
+    </tr> 
+    <tr>
+        <td>intelligent</td>
+        <td>智能排序</td>
+        <td>否</td>
+        <td>distance(离我最近),time(发布时间)</td>
+    </tr> 
+    <tr>
+        <td>tag</td>
+        <td>标签</td>
+        <td>否</td>
+        <td>student(学生兼职),team(团队兼职),characteristic(特色兼职),senior(高端兼职)</td>
+    </tr>
+    <tr>
+        <td>pageSize</td>
+        <td>分页</td>
+        <td>否</td>
+        <td>默认10</td>
+    </tr> 
+    <tr>
+        <td>page</td>
+        <td>分页</td>
+        <td>否</td>
+        <td>默认1</td>
+    </tr>                
+</table>
+
+***
+
+###### 获取热门兼职列表
+
+> `/common/getHotJobList`
+
+> `POST`
+
+> `{status:0,data:[{id:1,title:'急招兼职律师',jobType:{Id:1,name:'礼仪',color:'red'},regionId:1,regionName:'建邺区',endDate:'2015-04-01',readCount:80,salary:'20.5',salaryUnit:'元/时',jobTag:[{id:1,code:'student',name:'学生兼职',color:'blue'},{id:2,code:'society',name:'社会兼职',color:'yellow'}]},{xxx},{xxx}]}`
+
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号<td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>regionId</td>
+        <td>区域</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>pageSize</td>
+        <td>分页</td>
+        <td>否</td>
+        <td>默认10</td>
+    </tr> 
+    <tr>
+        <td>page</td>
+        <td>分页</td>
+        <td>否</td>
+        <td>默认1</td>
+    </tr>                
+</table>
+
+***
+
+###### 获取可能感兴趣的兼职列表
+
+> `/common/getMayInterestJobList`
+
+> `POST`
+
+> `{status:0,data:[{id:1,title:'急招兼职律师',jobType:{Id:1,name:'礼仪',color:'red'},regionId:1,regionName:'建邺区',endDate:'2015-04-01',readCount:80,salary:'20.5',salaryUnit:'元/时',jobTag:[{id:1,code:'student',name:'学生兼职',color:'blue'},{id:2,code:'society',name:'社会兼职',color:'yellow'}]},{xxx},{xxx}]}`
+
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号<td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>regionId</td>
+        <td>区域</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>类别</td>
+        <td>否</td>
+        <td>system(系统推荐，默认),distance(附近)</td>
+    </tr>
+    <tr>
+        <td>pageSize</td>
+        <td>分页</td>
+        <td>否</td>
+        <td>默认10</td>
+    </tr> 
+    <tr>
+        <td>page</td>
+        <td>分页</td>
+        <td>否</td>
+        <td>默认1</td>
+    </tr>                
+</table>
+
+***
+
+###### 获取兼职详情
+
+> `/common/getJobDetail`
+
+> `POST`
+
+> `{status:0,data:{id:1,poster:{id:1,type:'merchant',name:'南京硕高科技有限公司',score:'200'},jobTag:[{id:1,code:'student',name:'学生兼职',color:'blue'},{id:2,code:'society',name:'社会兼职',color:'yellow'}],title:'急招兼职律师',jobType:{Id:1,name:'礼仪',color:'red'},region:{id:1,name:'建邺区'},endDate:'2015-04-01',readCount:80,needCount:6,salary:'120',salaryUnit:'元/时',description:'做事认真负责，服从管理',location:{detail:'南京河西万达广场F座',longitude:'30.132',latitude:'120.233'},contacts:'高经理',contactInfo:'1391398888',contactEmail:'hujbn@163.com'}}`
+
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号<td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>jobId</td>
+        <td>兼职id</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+                   
+</table>
+
+***
+
+###### 收藏兼职
+
+> `/common/saveFavoriteJob`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号<td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>jobId</td>
+        <td>兼职id</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+                   
+</table>
+
+***
+
+###### 申请兼职
+
+> `/common/applyJob`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号<td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>jobId</td>
+        <td>兼职id</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+                   
+</table>
+
+***
+
+###### 评论兼职
+
+> `/common/commentJob`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号<td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>jobId</td>
+        <td>兼职id</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>content</td>
+        <td>评论内容</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+                   
+</table>
+
+***
+
+###### 获取预设投诉列表
+
+> `/common/getPreparedComplaintList`
+
+> `GET`
+
+> `{status:0,data:[{id:1,code:'notMatch',content:'与发布的内容不符'},{id:2,code:'other',content:'其他投诉'},{xxx}]}`
+
+***
+
+###### 投诉兼职
+
+> `/common/complaintJob`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号<td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>jobId</td>
+        <td>兼职id</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>content</td>
+        <td>评论内容</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+                   
+</table>
+
+***
+
+###### 获取求职简历列表
+
+> `/common/getCVList`
+
+> `POST`
+
+> `{status:0,data:[{ownerType:'person',ownerId:2,nickname:'小黛',score:200,avatar:'http://img.qiuniu.com/sdkfjs.png',isCertify:'N',school:'南京财经大学',readCount:80,jobType[{id:1,name:'销售'},{id:2,name:'临时工'}]},{xxx},{xxx}]}`
+
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号<td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>注册类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>regionId</td>
+        <td>区域</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>jobType</td>
+        <td>类型</td>
+        <td>否</td>
+        <td>保安,礼仪等</td>
+    </tr> 
+    <tr>
+        <td>intelligent</td>
+        <td>智能排序</td>
+        <td>否</td>
+        <td>distance(离我最近),time(发布时间)</td>
+    </tr> 
+    <tr>
+        <td>pageSize</td>
+        <td>分页</td>
+        <td>否</td>
+        <td>默认10</td>
+    </tr> 
+    <tr>
+        <td>page</td>
+        <td>分页</td>
+        <td>否</td>
+        <td>默认1</td>
+    </tr>     
+                   
+</table>
+
+***
+
+###### 检查更新
+
+> `/common/checkVersion`
+
+> `POST`
+
+> `{status:0,data:{isNeed:'Y',type:'android',type:'url',file:'xxxxx',url:'xxxx.apk'}}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>客户类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>clientType</td>
+        <td>客户端类型</td>
+        <td>是</td>
+        <td>ios6/ios7/android</td>
+    </tr> 
+    <tr>
+        <td>version</td>
+        <td>当前版本</td>
+        <td>是</td>
+        <td></td>
+    </tr>       
+</table>
+
+***
+
+###### 关于我们
+
+> `/common/moreInfo`
+
+> `POST`
+
+> `{status:0,data:{phone:'1381388888',email:'jianggong@163.com',content:'介绍有兼公社...',customerServicePhone:'1391398888'}}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>客户类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>clientType</td>
+        <td>客户端类型</td>
+        <td>是</td>
+        <td>ios6/ios7/android</td>
+    </tr> 
+    <tr>
+        <td>version</td>
+        <td>当前版本</td>
+        <td>是</td>
+        <td></td>
+    </tr>       
+</table>
+
+***
+
+###### 意见反馈
+
+> `/common/feedback`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号<td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>email</td>
+        <td>电子邮箱<td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>客户类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>clientType</td>
+        <td>客户端类型</td>
+        <td>是</td>
+        <td>ios6/ios7/android</td>
+    </tr> 
+    <tr>
+        <td>version</td>
+        <td>当前版本</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>content</td>
+        <td>内容</td>
+        <td>是</td>
+        <td></td>
+    </tr>            
+</table>
+
+***
+
+###### 给我们评价
+
+> `/common/commentUS`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>客户类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>clientType</td>
+        <td>客户端类型</td>
+        <td>是</td>
+        <td>ios6/ios7/android</td>
+    </tr> 
+    <tr>
+        <td>version</td>
+        <td>当前版本</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>content</td>
+        <td>内容</td>
+        <td>是</td>
+        <td></td>
+    </tr>            
+</table>
+
+***
+
+###### 我的积分
+
+> `/common/myScore`
+
+> `POST`
+
+> `{status:0,data:{score:450,haveSignIn:55889,continueDays:3}}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号<td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>    
+    <tr>
+        <td>type</td>
+        <td>客户类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+</table>
+
+***
+
+###### 更新是否提醒每天签到
+
+> `/common/updateSignInAlertStatus`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号<td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>    
+    <tr>
+        <td>type</td>
+        <td>客户类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>status</td>
+        <td>是否提醒</td>
+        <td>是</td>
+        <td>Y/N</td>
+    </tr>
+</table>
+
+***
+
+
+###### 创建申请信息
+
+> `/common/saveApplyInfo`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号<td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>    
+    <tr>
+        <td>type</td>
+        <td>客户类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>申请类型</td>
+        <td>是</td>
+        <td>邀请面试 II,申请面试 AI,申请入团 AT,邀请入团 IT</td>
+    </tr>
+    <tr>
+        <td>toType</td>
+        <td>申请对象类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>  
+    <tr>
+        <td>toId</td>
+        <td>申请对象Id</td>
+        <td>是</td>
+        <td></td>
+    </tr>       
+</table>
+
+***
