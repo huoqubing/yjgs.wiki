@@ -47,13 +47,13 @@
     </tr>
     <tr>
         <td>pageSize</td>
-        <td>分页<td>
+        <td>分页</td>
         <td>否</td>
         <td>默认 10</td>
     </tr>
     <tr>
         <td>page</td>
-        <td>分页<td>
+        <td>分页</td>
         <td>否</td>
         <td>默认 1</td>
     </tr>        
@@ -237,13 +237,13 @@
     </tr>
     <tr>
         <td>jobId</td>
-        <td>职位id<td>
+        <td>职位id</td>
         <td>是</td>
         <td></td>
     </tr> 
     <tr>
         <td>status</td>
-        <td>状态<td>
+        <td>状态</td>
         <td>是</td>
         <td>expired(已过期),updating(正在更新),done(已招满),cancel(撤销)</td>
     </tr> 
@@ -274,13 +274,13 @@
     </tr>
     <tr>
         <td>pageSize</td>
-        <td>分页<td>
+        <td>分页</td>
         <td>否</td>
         <td>默认 10</td>
     </tr>
     <tr>
         <td>page</td>
-        <td>分页<td>
+        <td>分页</td>
         <td>否</td>
         <td>默认 1</td>
     </tr> 
@@ -311,7 +311,7 @@
     </tr>
     <tr>
         <td>favoriteId</td>
-        <td>收藏id<td>
+        <td>收藏id</td>
         <td>是</td>
         <td></td>
     </tr>

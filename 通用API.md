@@ -264,7 +264,7 @@
     </tr>
     <tr>
         <td>parentId</td>
-        <td>父级id<td>
+        <td>父级id</td>
         <td>是</td>
         <td>省级可传-1</td>
     </tr>
