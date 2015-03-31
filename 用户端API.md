@@ -17,7 +17,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -51,13 +51,13 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
     <tr>
         <td>cvId</td>
-        <td>简历id<td>
+        <td>简历id</td>
         <td>否</td>
         <td></td>
     </tr>    
@@ -69,85 +69,85 @@
     </tr>  
     <tr>
         <td>jobType</td>
-        <td>求职意向<td>
+        <td>求职意向</td>
         <td>是</td>
         <td>多个以逗号分隔</td>
     </tr>
     <tr>
         <td>expSalary</td>
-        <td>期望薪资<td>
+        <td>期望薪资</td>
         <td>否</td>
         <td></td>
     </tr>  
     <tr>
         <td>nickname</td>
-        <td>昵称<td>
+        <td>昵称</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
         <td>realName</td>
-        <td>真实姓名<td>
+        <td>真实姓名</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
         <td>gender</td>
-        <td>性别<td>
+        <td>性别</td>
         <td>是</td>
         <td></td>
     </tr>  
     <tr>
         <td>height</td>
-        <td>身高<td>
+        <td>身高</td>
         <td>否</td>
         <td></td>
     </tr>
     <tr>
         <td>birthday</td>
-        <td>出生年月<td>
+        <td>出生年月</td>
         <td>否</td>
         <td>yyyy-MM-dd</td>
     </tr>  
     <tr>
         <td>regionId</td>
-        <td>区域<td>
+        <td>区域</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
         <td>school</td>
-        <td>学校<td>
+        <td>学校</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
         <td>email</td>
-        <td>邮箱<td>
+        <td>邮箱</td>
         <td>是</td>
         <td></td>
     </tr>  
     <tr>
         <td>qq</td>
-        <td>qq<td>
+        <td>qq</td>
         <td>否</td>
         <td></td>
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td></td>
     </tr>  
     <tr>
         <td>introduce</td>
-        <td>自我评价<td>
+        <td>自我评价</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
         <td>experience</td>
-        <td>工作经验<td>
+        <td>工作经验</td>
         <td>是</td>
         <td></td>
     </tr>                        
@@ -173,7 +173,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -210,19 +210,19 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
     <tr>
         <td>pageSize</td>
-        <td>分页<td>
+        <td>分页</td>
         <td>否</td>
         <td>默认 10</td>
     </tr>
     <tr>
         <td>page</td>
-        <td>分页<td>
+        <td>分页</td>
         <td>否</td>
         <td>默认 1</td>
     </tr> 
@@ -247,13 +247,13 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
     <tr>
         <td>favoriteId</td>
-        <td>收藏id<td>
+        <td>收藏id</td>
         <td>是</td>
         <td></td>
     </tr>
@@ -282,19 +282,19 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
     <tr>
         <td>pageSize</td>
-        <td>分页<td>
+        <td>分页</td>
         <td>否</td>
         <td>默认 10</td>
     </tr>
     <tr>
         <td>page</td>
-        <td>分页<td>
+        <td>分页</td>
         <td>否</td>
         <td>默认 1</td>
     </tr> 
@@ -321,19 +321,19 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
     <tr>
         <td>applyId</td>
-        <td>申请ID<td>
+        <td>申请ID</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
         <td>status</td>
-        <td>是否同意<td>
+        <td>是否同意</td>
         <td>是</td>
         <td>APPROVE 同意，DENY 拒绝</td>
     </tr> 
@@ -358,25 +358,25 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
     <tr>
         <td>type</td>
-        <td>评论类型<td>
+        <td>评论类型</td>
         <td>是</td>
         <td>been 被评价 do 评价</td>
     </tr>
     <tr>
         <td>pageSize</td>
-        <td>分页<td>
+        <td>分页</td>
         <td>否</td>
         <td>默认 10</td>
     </tr>
     <tr>
         <td>page</td>
-        <td>分页<td>
+        <td>分页</td>
         <td>否</td>
         <td>默认 1</td>
     </tr> 

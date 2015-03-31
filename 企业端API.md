@@ -332,19 +332,19 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
     <tr>
         <td>pageSize</td>
-        <td>分页<td>
+        <td>分页</td>
         <td>否</td>
         <td>默认 10</td>
     </tr>
     <tr>
         <td>page</td>
-        <td>分页<td>
+        <td>分页</td>
         <td>否</td>
         <td>默认 1</td>
     </tr> 
@@ -371,19 +371,19 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
     <tr>
         <td>applyId</td>
-        <td>申请ID<td>
+        <td>申请ID</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
         <td>status</td>
-        <td>是否同意<td>
+        <td>是否同意</td>
         <td>是</td>
         <td>APPROVE 同意，DENY 拒绝</td>
     </tr> 
@@ -408,37 +408,37 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
     <tr>
         <td>businessLicencePic</td>
-        <td>营业执照<td>
+        <td>营业执照</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
         <td>businessCodePic</td>
-        <td>企业代码证<td>
+        <td>企业代码证</td>
         <td>是</td>
         <td></td>
     </tr> 
     <tr>
         <td>taxPic</td>
-        <td>税务登记证<td>
+        <td>税务登记证</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
         <td>ownerIDPic</td>
-        <td>法人身份证<td>
+        <td>法人身份证</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
         <td>ownerPhone</td>
-        <td>法人联系电话<td>
+        <td>法人联系电话</td>
         <td>是</td>
         <td></td>
     </tr>        
@@ -463,13 +463,13 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
     <tr>
         <td>picUrl</td>
-        <td>照片<td>
+        <td>照片</td>
         <td>是</td>
         <td></td>
     </tr>
@@ -494,7 +494,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -531,13 +531,13 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
     <tr>
         <td>picId</td>
-        <td>照片id<td>
+        <td>照片id</td>
         <td>是</td>
         <td></td>
     </tr>

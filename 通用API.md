@@ -15,7 +15,7 @@
     </tr>
     <tr>
         <td>clientType</td>
-        <td>客户端类型<td>
+        <td>客户端类型</td>
         <td>是</td>
         <td>android/ios6/ios7 等</td>
     </tr>
@@ -300,7 +300,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -334,7 +334,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -366,7 +366,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -398,7 +398,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -466,7 +466,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -516,7 +516,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
