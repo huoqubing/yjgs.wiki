@@ -16,7 +16,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -41,7 +41,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -61,9 +61,11 @@
 
 ***
 
-###### 创建职位
+###### 保存或更新职位
 
-> `/merchant/saveJob`
+> `保存或更新简历，jobId存在则为更新，否则保存`
+
+> `/merchant/saveOrUpdateJob`
 
 > `POST`
 
@@ -78,127 +80,133 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
     <tr>
+        <td>jobId</td>
+        <td>职位ID</td>
+        <td>否</td>
+        <td></td>
+    </tr>    
+    <tr>
         <td>title</td>
-        <td>标题<td>
+        <td>标题</td>
         <td>是</td>
         <td></td>
     </tr>  
     <tr>
         <td>jobType</td>
-        <td>类型<td>
+        <td>类型</td>
         <td>是</td>
         <td>多个以逗号分隔</td>
     </tr>
     <tr>
         <td>endDate</td>
-        <td>截止日期<td>
+        <td>截止日期</td>
         <td>是</td>
         <td></td>
     </tr> 
     <tr>
         <td>needCount</td>
-        <td>招聘人数<td>
+        <td>招聘人数</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
         <td>salary</td>
-        <td>薪水<td>
+        <td>薪水</td>
         <td>是</td>
         <td></td>
     </tr>  
     <tr>
         <td>salaryUnit</td>
-        <td>薪水单位<td>
+        <td>薪水单位</td>
         <td>否</td>
         <td>默认 元/时</td>
     </tr>
     <tr>
         <td>chargePeriod</td>
-        <td>结算周期<td>
+        <td>结算周期</td>
         <td>是</td>
         <td></td>
     </tr> 
     <tr>
         <td>chargeType</td>
-        <td>结算类型<td>
+        <td>结算类型</td>
         <td>否</td>
         <td>默认 日/结</td>
     </tr>
     <tr>
         <td>jobTag</td>
-        <td>标签<td>
+        <td>标签</td>
         <td>否</td>
         <td>多个以逗号分隔</td>
     </tr>  
     <tr>
         <td>jobStatus</td>
-        <td>状态<td>
+        <td>状态</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
         <td>description</td>
-        <td>个人说明<td>
+        <td>个人说明</td>
         <td>是</td>
         <td></td>
     </tr> 
     <tr>
         <td>regionId</td>
-        <td>区域id<td>
+        <td>区域id</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
         <td>address</td>
-        <td>详细地址<td>
+        <td>详细地址</td>
         <td>是</td>
         <td></td>
     </tr>  
     <tr>
         <td>longitude</td>
-        <td>经度<td>
+        <td>经度</td>
         <td>否</td>
         <td></td>
     </tr>
     <tr>
         <td>latitude</td>
-        <td>纬度<td>
+        <td>纬度</td>
         <td>否</td>
         <td></td>
     </tr> 
     <tr>
         <td>contacts</td>
-        <td>联系人<td>
+        <td>联系人</td>
         <td>是</td>
         <td></td>
     </tr> 
     <tr>
         <td>contactInfo</td>
-        <td>联系电话<td>
+        <td>联系电话</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
         <td>isCanSmsApply</td>
-        <td>是否可短信报名<td>
+        <td>是否可短信报名</td>
         <td>是</td>
         <td>Y/N</td>
     </tr>  
     <tr>
         <td>isCanPhone</td>
-        <td>是否可电话咨询<td>
+        <td>是否可电话咨询</td>
         <td>是</td>
         <td>Y/N</td>
     </tr>
     <tr>
         <td>contactEmail</td>
-        <td>电子邮件<td>
+        <td>电子邮件</td>
         <td>是</td>
         <td></td>
     </tr>                   
@@ -223,7 +231,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -260,7 +268,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -297,7 +305,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>电话号码<td>
+        <td>电话号码</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>

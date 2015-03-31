@@ -61,9 +61,11 @@
 
 ***
 
-###### 创建职位
+###### 保存或更新职位
 
-> `/team/saveJob`
+> `保存或更新简历，jobId存在则为更新，否则保存`
+
+> `/team/saveOrUpdateJob`
 
 > `POST`
 
@@ -83,8 +85,14 @@
         <td>对称加密</td>
     </tr>
     <tr>
+        <td>jobId</td>
+        <td>职位ID</td>
+        <td>否</td>
+        <td></td>
+    </tr>
+    <tr>
         <td>title</td>
-        <td>标题<td>
+        <td>标题</td>
         <td>是</td>
         <td></td>
     </tr>  

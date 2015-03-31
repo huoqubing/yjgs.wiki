@@ -572,7 +572,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -611,7 +611,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -650,7 +650,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -689,7 +689,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -744,7 +744,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -789,7 +789,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>
@@ -925,13 +925,13 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td></td>
     </tr>
     <tr>
         <td>email</td>
-        <td>电子邮箱<td>
+        <td>电子邮箱</td>
         <td>是</td>
         <td></td>
     </tr>
@@ -1023,7 +1023,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>    
@@ -1054,7 +1054,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>    
@@ -1092,7 +1092,7 @@
     </tr>
     <tr>
         <td>phone</td>
-        <td>手机号<td>
+        <td>手机号</td>
         <td>是</td>
         <td>对称加密</td>
     </tr>    

@@ -63,7 +63,7 @@
     </tr>    
     <tr>
         <td>freeTime</td>
-        <td>空闲时间表<td>
+        <td>空闲时间表</td>
         <td>是</td>
         <td></td>
     </tr>  
