@@ -1103,7 +1103,7 @@
         <td>merchant(企业)/team(团体)/person(个人)</td>
     </tr>
     <tr>
-        <td>type</td>
+        <td>applyType</td>
         <td>申请类型</td>
         <td>是</td>
         <td>邀请面试 II,申请面试 AI,申请入团 AT,邀请入团 IT</td>
@@ -1120,6 +1120,32 @@
         <td>是</td>
         <td></td>
     </tr>       
+</table>
+
+***
+
+###### 获取学校列表
+
+> `/common/getSchoolList`
+
+> `POST`
+
+> `{status:0,data:[{id:1,name:'南京大学'},{id:2,name:'东南大学'},{xxx}]}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>regionId</td>
+        <td>区域id</td>
+        <td>是</td>
+        <td></td>
+    </tr>    
+          
 </table>
 
 ***
