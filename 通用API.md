@@ -72,7 +72,7 @@
 
 ###### 验证注册验证码
 
-> `通过验证后，会在response的header中写入一token。后续设置密码请求，会传入该token，服务器端会对该token的合法性进行验证`
+> `通过验证后，会在response的header中写入一token。后续设置密码请求，需传入该token，服务器端会对该token的合法性进行验证`
 
 > `/common/checkRegisterSmsCode`
 
@@ -142,7 +142,7 @@
 
 ###### 登录
 
-> `登录成功后，服务端会生成一token，唯一代表该用户，并把该token写入response的header中。后续请求，会传入该token，服务器端会对该token的合法性进行验证`
+> `登录成功后，服务端会生成一token，唯一代表该用户，并把该token写入response的header中。后续请求，需传入该token，服务器端会对该token的合法性进行验证`
 
 > `/common/login`
 
@@ -334,11 +334,13 @@
 
 > `首页快捷入口，点击后根据code，调用/common/getJobList获取兼职列表`
 
+> `logo字段为图片的key，根据key通过/common/getFile/{key}可获取图片`
+
 > `/common/getQuickJobTagList`
 
 > `POST`
 
-> `{status:0,data:[{id:1,code:'student',name:'学生兼职',displayOrder:1,color:'blue',logo:'http://img.qiniu.com/adsfSD.png'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,code:'student',name:'学生兼职',displayOrder:1,color:'blue',logo:'adsfSD.png'},{xxx},{xxx}]}`
 
 
 <table>
@@ -368,9 +370,11 @@
 
 > `/common/getJobTagList`
 
+> `logo为图片key值`
+
 > `POST`
 
-> `{status:0,data:[{id:1,code:'student',name:'学生兼职',displayOrder:1,color:'blue',logo:'http://img.qiniu.com/adsfSD.png'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,code:'student',name:'学生兼职',displayOrder:1,color:'blue',logo:'adsfSD.png'},{xxx},{xxx}]}`
 
 
 <table>
@@ -791,9 +795,11 @@
 
 > `/common/getCVList`
 
+> `avatar字段为头像图片key值`
+
 > `POST`
 
-> `{status:0,data:[{ownerType:'person',ownerId:2,nickname:'小黛',score:200,avatar:'http://img.qiuniu.com/sdkfjs.png',isCertify:'N',school:'南京财经大学',readCount:80,jobType[{id:1,name:'销售'},{id:2,name:'临时工'}]},{xxx},{xxx}]}`
+> `{status:0,data:[{ownerType:'person',ownerId:2,nickname:'小黛',score:200,avatar:'sdkfjs.png',isCertify:'N',school:'南京财经大学',readCount:80,jobType[{id:1,name:'销售'},{id:2,name:'临时工'}]},{xxx},{xxx}]}`
 
 
 <table>
@@ -856,7 +862,7 @@
 
 > `POST`
 
-> `{status:0,data:{isNeed:'Y',type:'android',type:'url',file:'xxxxx',url:'xxxx.apk'}}`
+> `{status:0,data:{isNeed:'Y',type:'android',type:'url',url:'xxxx.apk'}}`
 
 <table>
     <tr>
@@ -1167,11 +1173,11 @@
 ***
 
 
-###### 上传图片
+###### 上传文件
 
-> `返回图片的key，后续可通过/common/getImg 接口来获取图片`
+> `返回图片的key，后续可通过/common/getFile/{key} 接口来获取文件`
 
-> `/common/uploadImg`
+> `/common/uploadFile`
 
 > `POST`
 
@@ -1198,7 +1204,7 @@
     </tr>       
     <tr>
         <td>file</td>
-        <td>图片文件</td>
+        <td>文件</td>
         <td>是</td>
         <td></td>
     </tr>           
@@ -1206,14 +1212,14 @@
 
 ***
 
-###### 获取图片
+###### 获取文件
 
-> `根据图片key值来获取图片,该url最后部分为图片key`
+> `根据文件key值来获取图片,该url最后部分为文件key`
 
-> `/common/getImg/{key}`
+> `/common/getFile/{key}`
 
 > `GET`
 
-> 返回图片文件流
+> 返回文件流
 
 ***

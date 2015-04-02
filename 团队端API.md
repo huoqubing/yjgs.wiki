@@ -3,9 +3,11 @@
 
 > `/team/getProfile`
 
+> `avatar 为头像图片key值`
+
 > `POST`
 
-> `{status:0,data:{id:1,name:'Tear团队',score:200,isCertify:'Y',avatar:'http://img.qiniu.com/sfdlj.png',email:'youjiangongshe@qq.com',qq:'1234567',phone:'1391398888',address:'江苏南京市万达广场F座',contacts:'刘经理',memberCount:6,startupTime:'2013-08-08',description:'Tear团队是由员工和管理组成的一个共同体。',pics:[{id:1,url:'http://img.qiniu.com/sdkf.png',displayOrder:1},{xxx},{xxx}]}}`
+> `{status:0,data:{id:1,name:'Tear团队',score:200,isCertify:'Y',avatar:'sfdlj.png',email:'youjiangongshe@qq.com',qq:'1234567',phone:'1391398888',address:'江苏南京市万达广场F座',contacts:'刘经理',memberCount:6,startupTime:'2013-08-08',description:'Tear团队是由员工和管理组成的一个共同体。',pics:[{id:1,imgKey:'sdkf.png',displayOrder:1},{xxx},{xxx}]}}`
 
 <table>
     <tr>
@@ -98,7 +100,7 @@
     </tr>  
     <tr>
         <td>jobType</td>
-        <td>类型</td>
+        <td>类型id</td>
         <td>是</td>
         <td>多个以逗号分隔</td>
     </tr>
@@ -140,7 +142,7 @@
     </tr>
     <tr>
         <td>jobTag</td>
-        <td>标签</td>
+        <td>标签id</td>
         <td>否</td>
         <td>多个以逗号分隔</td>
     </tr>  
@@ -202,13 +204,13 @@
         <td>isCanSmsApply</td>
         <td>是否可短信报名</td>
         <td>是</td>
-        <td>Y/N</td>
+        <td>可选项：Y/N</td>
     </tr>  
     <tr>
         <td>isCanPhone</td>
         <td>是否可电话咨询</td>
         <td>是</td>
-        <td>Y/N</td>
+        <td>可选项：Y/N</td>
     </tr>
     <tr>
         <td>contactEmail</td>
@@ -263,9 +265,11 @@
 
 > `/team/myFavoriteList`
 
+> `avatar字段为头像图片key值`
+
 > `POST`
 
-> `{status:0,data:[{id:1,favoriteType:'person',favoriteId:2,nickname:'李灵黛',score:200,avatar:'http://img.qiuniu.com/sdkfjs.png',isCertify:'N',school:'南京财经大学',readCount:80,jobType[{id:1,name:'销售'},{id:2,name:'临时工'}]},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,favoriteType:'person',favoriteId:2,nickname:'李灵黛',score:200,avatar:'sdkfjs.png',isCertify:'N',school:'南京财经大学',readCount:80,jobType[{id:1,name:'销售'},{id:2,name:'临时工'}]},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -466,7 +470,7 @@
         <td>对称加密</td>
     </tr>
     <tr>
-        <td>picUrl</td>
+        <td>imgKey</td>
         <td>照片</td>
         <td>是</td>
         <td></td>
@@ -479,9 +483,11 @@
 
 > `/team/getPicList`
 
+> `imgKey字段为图片key值`
+
 > `POST`
 
-> `{status:0,data:[{id:1,title:'10.1游玩',url:'http://img.qiniu.com/sdfsd.png'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,title:'10.1游玩',imgKey:'sfsd.png'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -547,9 +553,11 @@
 
 > `/team/getMemberList`
 
+> `avatar字段为头像图片key`
+
 > `POST`
 
-> `{status:0,data:[{id:1,name:'顾莫言',avatar:'http://img.qiniu.com/sdfsd.png'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,name:'顾莫言',avatar:'imgKey'},{xxx},{xxx}]}`
 
 <table>
     <tr>

@@ -3,9 +3,11 @@
 
 > `/person/getCVDetail`
 
+> `avatar字段 为头像图片key值`
+
 > `POST`
 
-> `{status:0,data:[{ownerType:'person',ownerId:2,nickname:'王二丫',gender:'女',realName:'李灵黛',email:'youjiangongshe@qq.com',qq:'1234567',phone:'1391398888',age:22,height:165,region:'江苏 南京',score:200,avatar:'http://img.qiuniu.com/sdkfjs.png',isCertify:'N',school:'南京大学',jobType[{id:1,name:'销售'},{id:2,name:'临时工'}]},{xxx},{xxx}],introduce:'工作积极认真，细心负责，熟练运用办公软件...',experience:'本人自毕业以来曾在手机店担任营业员...'}`
+> `{status:0,data:[{ownerType:'person',ownerId:2,nickname:'王二丫',gender:'女',realName:'李灵黛',email:'youjiangongshe@qq.com',qq:'1234567',phone:'1391398888',age:22,height:165,region:'江苏 南京',score:200,avatar:'sdfsdf',isCertify:'N',school:'南京大学',jobType[{id:1,name:'销售'},{id:2,name:'临时工'}]},{xxx},{xxx}],introduce:'工作积极认真，细心负责，熟练运用办公软件...',experience:'本人自毕业以来曾在手机店担任营业员...'}`
 
 
 <table>
@@ -345,9 +347,11 @@
 
 > `/person/myCommentList`
 
+> `avatar字段为 图片key值`
+
 > `POST`
 
-> `{status:0,data:[{id:1,type:'been',content:'工作态度认真，按时完成公司的任务',author:{type:'merchant',id:1,name:'南京泰邦人力资源公司',avatar:'http://img.qiniu.com/sdfjl.png'},dateTime:'2015-04-01 10:00:00'},{id:2,type:'do',content:'老板人很好，合作很愉快',partner:{type:'merchant',id:1,name:'南京硕高信息技术有限公司',avatar:'http://img.qiniu.com/sdfjl.png'},dateTime:'2015-04-01 10:00:00'},{xxx}]}`
+> `{status:0,data:[{id:1,type:'been',content:'工作态度认真，按时完成公司的任务',author:{type:'merchant',id:1,name:'南京泰邦人力资源公司',avatar:'imgKey'},dateTime:'2015-04-01 10:00:00'},{id:2,type:'do',content:'老板人很好，合作很愉快',partner:{type:'merchant',id:1,name:'南京硕高信息技术有限公司',avatar:'imgKey'},dateTime:'2015-04-01 10:00:00'},{xxx}]}`
 
 <table>
     <tr>
@@ -366,7 +370,7 @@
         <td>type</td>
         <td>评论类型</td>
         <td>是</td>
-        <td>been 被评价 do 评价</td>
+        <td>可选项，been: 被评价, do: 评价</td>
     </tr>
     <tr>
         <td>pageSize</td>
