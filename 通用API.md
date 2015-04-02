@@ -4,7 +4,23 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,type:'android',picUrl:'http://img.qiniu.com/abXdfj.png',displayOrder:1},{xxx},{xxx}]}`
+> `{
+       status:0,
+       data:[
+           {
+               id:1,
+               type:'android',
+               picKey:'abXdfj',
+               displayOrder:1
+           },
+           {
+               xxx
+           },
+           {
+               xxx
+           }
+       ]
+   }`
 
 <table>
     <tr>
@@ -17,7 +33,7 @@
         <td>clientType</td>
         <td>客户端类型</td>
         <td>是</td>
-        <td>android/ios6/ios7 等</td>
+        <td>android/ios6/ios7</td>
     </tr>
 </table>
 
@@ -46,9 +62,9 @@
     </tr>
     <tr>
         <td>type</td>
-        <td>注册类型</td>
+        <td>客户类型</td>
         <td>是</td>
-        <td>merchant(企业)/team(团体)/(person)个人</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
     </tr>
 </table>
 
@@ -522,7 +538,7 @@
     </tr>
     <tr>
         <td>type</td>
-        <td>注册类型</td>
+        <td>客户类型</td>
         <td>是</td>
         <td>merchant(企业)/team(团体)/person(个人)</td>
     </tr>
@@ -533,7 +549,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>type</td>
+        <td>searchType</td>
         <td>类别</td>
         <td>否</td>
         <td>system(系统推荐，默认),distance(附近)</td>
@@ -578,7 +594,7 @@
     </tr>
     <tr>
         <td>type</td>
-        <td>注册类型</td>
+        <td>用户类型</td>
         <td>是</td>
         <td>merchant(企业)/team(团体)/person(个人)</td>
     </tr>
@@ -617,7 +633,7 @@
     </tr>
     <tr>
         <td>type</td>
-        <td>注册类型</td>
+        <td>用户类型</td>
         <td>是</td>
         <td>merchant(企业)/team(团体)/person(个人)</td>
     </tr>
@@ -656,7 +672,7 @@
     </tr>
     <tr>
         <td>type</td>
-        <td>注册类型</td>
+        <td>用户类型</td>
         <td>是</td>
         <td>merchant(企业)/team(团体)/person(个人)</td>
     </tr>
@@ -695,7 +711,7 @@
     </tr>
     <tr>
         <td>type</td>
-        <td>注册类型</td>
+        <td>用户类型</td>
         <td>是</td>
         <td>merchant(企业)/team(团体)/person(个人)</td>
     </tr>
@@ -750,7 +766,7 @@
     </tr>
     <tr>
         <td>type</td>
-        <td>注册类型</td>
+        <td>用户类型</td>
         <td>是</td>
         <td>merchant(企业)/team(团体)/person(个人)</td>
     </tr>
@@ -795,7 +811,7 @@
     </tr>
     <tr>
         <td>type</td>
-        <td>注册类型</td>
+        <td>用户类型</td>
         <td>是</td>
         <td>merchant(企业)/team(团体)/person(个人)</td>
     </tr>
@@ -1098,7 +1114,7 @@
     </tr>    
     <tr>
         <td>type</td>
-        <td>客户类型</td>
+        <td>用户类型</td>
         <td>是</td>
         <td>merchant(企业)/team(团体)/person(个人)</td>
     </tr>
@@ -1110,7 +1126,7 @@
     </tr>
     <tr>
         <td>toType</td>
-        <td>申请对象类型</td>
+        <td>客户类型</td>
         <td>是</td>
         <td>merchant(企业)/team(团体)/person(个人)</td>
     </tr>  
@@ -1147,5 +1163,57 @@
     </tr>    
           
 </table>
+
+***
+
+
+###### 上传图片
+
+> `返回图片的key，后续可通过/common/getImg 接口来获取图片`
+
+> `/common/uploadImg`
+
+> `POST`
+
+> `{status:0,data:{key:'xafdsdfs'}}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td>对称加密</td>
+    </tr>    
+    <tr>
+        <td>type</td>
+        <td>客户类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>       
+    <tr>
+        <td>file</td>
+        <td>图片文件</td>
+        <td>是</td>
+        <td></td>
+    </tr>           
+</table>
+
+***
+
+###### 获取图片
+
+> `根据图片key值来获取图片,该url最后部分为图片key`
+
+> `/common/getImg/{key}`
+
+> `GET`
+
+> 返回图片文件流
 
 ***
