@@ -5,22 +5,22 @@
 > `POST`
 
 > `{
-       status:0,
-       data:[
-           {
-               id:1,
-               type:'android',
-               picKey:'abXdfj',
-               displayOrder:1
-           },
-           {
-               xxx
-           },
-           {
-               xxx
-           }
-       ]
-   }`
+>       status:0,
+>       data:[
+>           {
+>               id:1,
+>               type:'android',
+>               picKey:'abXdfj',
+>               displayOrder:1
+>           },
+>           {
+>               xxx
+>           },
+>           {
+>               xxx
+>           }
+>       ]
+>   }`
 
 <table>
     <tr>
