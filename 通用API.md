@@ -39,6 +39,33 @@
 
 ***
 
+###### 获取首页广告列表
+
+> `type字段暂只支持web，即点击后，跳转一web页面`
+
+> `/common/getAdvertisementList`
+
+> `POST`
+
+> `{status:0,data:[{id:1,type:'web',imgKey:'abXdfj.png',displayOrder:1,url:'www.baidu.com'},{xxx},{xxx}]}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>regionId</td>
+        <td>区域ID</td>
+        <td>否</td>
+        <td>选取默认广告</td>
+    </tr>
+</table>
+
+***
+
 ###### 获取注册验证码
 
 > `/common/getRegisterSmsCode`
