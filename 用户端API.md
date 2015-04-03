@@ -21,7 +21,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>cvId</td>
@@ -55,7 +55,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>cvId</td>
@@ -177,7 +177,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>pageSize</td>
@@ -214,7 +214,7 @@
         <td>phone</td>
         <td>电话号码</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>pageSize</td>
@@ -251,7 +251,7 @@
         <td>phone</td>
         <td>电话号码</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>favoriteId</td>
@@ -286,7 +286,7 @@
         <td>phone</td>
         <td>电话号码</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>pageSize</td>
@@ -325,7 +325,7 @@
         <td>phone</td>
         <td>电话号码</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>applyId</td>
@@ -364,7 +364,7 @@
         <td>phone</td>
         <td>电话号码</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>type</td>
