@@ -85,7 +85,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td>加密</td>
     </tr>
     <tr>
         <td>type</td>
@@ -118,7 +118,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>type</td>
@@ -150,6 +150,12 @@
         <th>描述</th>
         <th>必填</th>
         <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
     </tr>
     <tr>
         <td>type</td>
@@ -188,7 +194,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>    
     <tr>
         <td>type</td>
@@ -256,7 +262,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>    
     <tr>
         <td>type</td>
@@ -345,7 +351,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>type</td>
@@ -381,7 +387,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>type</td>
@@ -415,7 +421,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>type</td>
@@ -447,7 +453,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>type</td>
@@ -515,7 +521,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>type</td>
@@ -565,7 +571,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>type</td>
@@ -621,7 +627,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>type</td>
@@ -660,7 +666,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>type</td>
@@ -699,7 +705,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>type</td>
@@ -738,7 +744,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>type</td>
@@ -793,7 +799,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>type</td>
@@ -840,7 +846,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>
     <tr>
         <td>type</td>
@@ -1074,7 +1080,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>    
     <tr>
         <td>type</td>
@@ -1105,7 +1111,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>    
     <tr>
         <td>type</td>
@@ -1143,7 +1149,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>    
     <tr>
         <td>type</td>
@@ -1221,7 +1227,7 @@
         <td>phone</td>
         <td>手机号</td>
         <td>是</td>
-        <td>对称加密</td>
+        <td></td>
     </tr>    
     <tr>
         <td>type</td>
