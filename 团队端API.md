@@ -1,4 +1,79 @@
 
+###### 更新团队信息
+
+> `/team/updateProfile`
+
+> `POST`
+
+> `{status:0,data:{id:1,name:'Tear团队',score:200,isCertify:'Y',avatar:'sfdlj.png',email:'youjiangongshe@qq.com',qq:'1234567',phone:'1391398888',address:'江苏南京市万达广场F座',contacts:'刘经理',memberCount:6,startupTime:'2013-08-08',description:'Tear团队是由员工和管理组成的一个共同体。',pics:[{id:1,imgKey:'sdkf.png',displayOrder:1},{xxx},{xxx}]}}`
+
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>电话号码</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>name</td>
+        <td>团队名称</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>address</td>
+        <td>团队地址</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>memberCount</td>
+        <td>团队成员</td>
+        <td>是</td>
+        <td></td>
+    </tr>    
+    <tr>
+        <td>contactInfo</td>
+        <td>联系电话</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>contacts</td>
+        <td>联系负责人</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>qq</td>
+        <td>QQ</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>startTime</td>
+        <td>成立时间</td>
+        <td>是</td>
+        <td></td>
+    </tr>   
+    <tr>
+        <td>description</td>
+        <td>简介</td>
+        <td>是</td>
+        <td></td>
+    </tr>                 
+</table>
+
+***
+
+
 ###### 获取团队信息
 
 > `/team/getProfile`
@@ -7,7 +82,7 @@
 
 > `POST`
 
-> `{status:0,data:{id:1,name:'Tear团队',score:200,isCertify:'Y',avatar:'sfdlj.png',email:'youjiangongshe@qq.com',qq:'1234567',phone:'1391398888',address:'江苏南京市万达广场F座',contacts:'刘经理',memberCount:6,startupTime:'2013-08-08',description:'Tear团队是由员工和管理组成的一个共同体。',pics:[{id:1,imgKey:'sdkf.png',displayOrder:1},{xxx},{xxx}]}}`
+> `{status:0,data:{id:1,name:'Tear团队',score:200,isCertify:'Y',avatar:'sfdlj.png',email:'youjiangongshe@qq.com',qq:'1234567',contactInfo:'1391398888',address:'江苏南京市万达广场F座',contacts:'刘经理',memberCount:6,startupTime:'2013-08-08',description:'Tear团队是由员工和管理组成的一个共同体。',pics:[{id:1,imgKey:'sdkf.png',displayOrder:1},{xxx},{xxx}]}}`
 
 <table>
     <tr>

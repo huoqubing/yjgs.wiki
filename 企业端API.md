@@ -1,3 +1,69 @@
+###### 更新企业信息
+
+> `/merchant/updateProfile`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>电话号码</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>name</td>
+        <td>公司名称</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>address</td>
+        <td>公司地址</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>contactInfo</td>
+        <td>联系电话</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>contacts</td>
+        <td>联系负责人</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>qq</td>
+        <td>QQ</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>startTime</td>
+        <td>成立时间</td>
+        <td>是</td>
+        <td></td>
+    </tr>   
+    <tr>
+        <td>description</td>
+        <td>简介</td>
+        <td>是</td>
+        <td></td>
+    </tr>                 
+</table>
+
+***
 
 ###### 获取企业信息
 
@@ -7,7 +73,7 @@
 
 > `POST`
 
-> `{status:0,data:{id:1,name:'南京硕高技术公司',score:200,isCertify:'Y',avatar:'sfdlj.png',email:'youjiangongshe@qq.com',qq:'1234567',phone:'1391398888',address:'江苏南京市万达广场F座',contacts:'袁总',startupTime:'2013-08-08',description:'南京硕高技术公司位于南京河西万达广场....',pics:[{id:1,imgKey:'sdkf.png',displayOrder:1},{xxx},{xxx}]}}`
+> `{status:0,data:{id:1,name:'南京硕高技术公司',score:200,isCertify:'Y',avatar:'sfdlj.png',email:'youjiangongshe@qq.com',qq:'1234567',contactInfo:'1391398888',address:'江苏南京市万达广场F座',contacts:'袁总',startupTime:'2013-08-08',description:'南京硕高技术公司位于南京河西万达广场....',pics:[{id:1,imgKey:'sdkf.png',displayOrder:1},{xxx},{xxx}]}}`
 
 <table>
     <tr>
