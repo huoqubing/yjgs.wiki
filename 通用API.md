@@ -1034,6 +1034,12 @@
         <th>备注</th>
     </tr>
     <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>否</td>
+        <td>未登录状态，可不传该参数</td>
+    </tr>  
+    <tr>
         <td>type</td>
         <td>客户类型</td>
         <td>是</td>
