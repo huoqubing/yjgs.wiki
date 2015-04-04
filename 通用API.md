@@ -164,6 +164,12 @@
         <td>merchant(企业)/team(团体)/(person)个人</td>
     </tr>
     <tr>
+        <td>smsCode</td>
+        <td>验证码</td>
+        <td>是</td>
+        <td></td>
+    </tr>  
+    <tr>
         <td>password</td>
         <td>密码</td>
         <td>是</td>
