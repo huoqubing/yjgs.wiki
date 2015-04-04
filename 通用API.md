@@ -101,13 +101,13 @@
 
 > `通过验证后，会在response的header中写入一token。后续设置密码请求，需传入该token，服务器端会对该token的合法性进行验证`
 
-> `返回结果中，msg为"验证成功"，表示验证成功。否则失败`
+> `返回结果中，msg为'Y'，表示验证成功。否则失败`
 
 > `/common/checkRegisterSmsCode`
 
 > `POST`
 
-> `{status:0,msg:'验证成功'}`
+> `{status:0,msg:'Y'}`
 
 <table>
     <tr>
