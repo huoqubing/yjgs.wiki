@@ -371,7 +371,7 @@
 
 ###### 获取快捷入口列表
 
-> `首页快捷入口，点击后根据code，调用/common/getJobList获取兼职列表`
+> `首页快捷入口，点击后根据jobTagId，调用/common/getJobList获取兼职列表`
 
 > `logo字段为图片的key，根据key通过/common/getFile/{key}可获取图片`
 
@@ -474,7 +474,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>jobType</td>
+        <td>jobTypeId</td>
         <td>类型</td>
         <td>否</td>
         <td>保安,礼仪等</td>
@@ -486,7 +486,7 @@
         <td>distance(离我最近),time(发布时间)</td>
     </tr> 
     <tr>
-        <td>tag</td>
+        <td>jobTagId</td>
         <td>标签</td>
         <td>否</td>
         <td>student(学生兼职),team(团队兼职),characteristic(特色兼职),senior(高端兼职)</td>
@@ -867,7 +867,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>jobType</td>
+        <td>jobTypeId</td>
         <td>类型</td>
         <td>否</td>
         <td>保安,礼仪等</td>
