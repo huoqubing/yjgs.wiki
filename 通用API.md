@@ -1222,7 +1222,7 @@
 
 ###### 上传文件
 
-> `返回图片的key，后续可通过/common/getFile/{key} 接口来获取文件`
+> `返回文件的key，后续可通过/common/getFile/{key} 接口来获取文件`
 
 > `/common/uploadFile`
 
@@ -1261,7 +1261,7 @@
 
 ###### 获取文件
 
-> `根据文件key值来获取图片,该url最后部分为文件key`
+> `根据文件key值来获取文件,该url最后部分为文件key`
 
 > `/common/getFile/{key}`
 
