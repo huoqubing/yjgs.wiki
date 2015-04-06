@@ -157,44 +157,6 @@
 
 ***
 
-###### 猜你喜欢
-
-> `/person/getMayInterestJobList`
-
-> `POST`
-
-> `{status:0,data:[{id:1,title:'急招兼职律师',jobType:{Id:1,name:'礼仪',color:'red'},regionId:1,regionName:'建邺区',endDate:'2015-04-01',readCount:80,salary:'20.5',salaryUnit:'元/时',jobTag:[{id:1,code:'student',name:'学生兼职',color:'blue'},{id:2,code:'society',name:'社会兼职',color:'yellow'}]},{xxx},{xxx}]}`
-
-
-<table>
-    <tr>
-        <th>名称</th>
-        <th>描述</th>
-        <th>必填</th>
-        <th>备注</th>
-    </tr>
-    <tr>
-        <td>phone</td>
-        <td>手机号</td>
-        <td>是</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>pageSize</td>
-        <td>分页</td>
-        <td>否</td>
-        <td>默认10</td>
-    </tr> 
-    <tr>
-        <td>page</td>
-        <td>分页</td>
-        <td>否</td>
-        <td>默认1</td>
-    </tr>                
-</table>
-
-***
-
 ###### 我的收藏列表
 
 > `/person/myFavoriteList`
