@@ -163,7 +163,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,favoriteType:'job',favoriteId:2,title:'急招兼职律师',jobType:{Id:1,name:'礼仪',color:'red'},regionId:1,regionName:'建邺区',endDate:'2015-04-01',readCount:80,salary:'20.5',salaryUnit:'元/时',jobTag:[{id:1,code:'student',name:'学生兼职',color:'blue'},{id:2,code:'society',name:'社会兼职',color:'yellow'}]},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,itemType:'job',itemId:2,title:'急招兼职律师',jobType:{Id:1,name:'礼仪',color:'red'},regionId:1,regionName:'建邺区',endDate:'2015-04-01',readCount:80,salary:'20.5',salaryUnit:'元/时',jobTag:[{id:1,code:'student',name:'学生兼职',color:'blue'},{id:2,code:'society',name:'社会兼职',color:'yellow'}]},{xxx},{xxx}]}`
 
 <table>
     <tr>
