@@ -106,7 +106,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>birthday</td>
+        <td>birthdayStr</td>
         <td>出生年月</td>
         <td>否</td>
         <td>yyyy-MM-dd</td>
