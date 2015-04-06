@@ -901,7 +901,9 @@
 
 > `POST`
 
-> `{status:0,data:{isNeed:'Y',clientType:'android',downloadUrl:'xxxx.apk'}}`
+> `{status:0,data:{isNeed:'Y',clientType:'android',type:'url',fileKey:'xxxx.apk'}}`
+
+> `如果type字段为url，则fileKey字段为一下载url，如果type为key，则需根据fileKey通过/common/getFile/{fileKey}来获取文件`
 
 <table>
     <tr>
