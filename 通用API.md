@@ -901,7 +901,7 @@
 
 > `POST`
 
-> `{status:0,data:{isNeed:'Y',type:'android',type:'url',url:'xxxx.apk'}}`
+> `{status:0,data:{isNeed:'Y',clientType:'android',type:'url',url:'xxxx.apk'}}`
 
 <table>
     <tr>
