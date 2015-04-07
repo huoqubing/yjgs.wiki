@@ -344,7 +344,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,favoriteType:'person',favoriteId:2,nickname:'李灵黛',score:200,avatar:'sdkfjs.png',isCertify:'N',school:'南京财经大学',readCount:80,jobType[{id:1,name:'销售'},{id:2,name:'临时工'}]},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,itemType:'person',itemId:2,nickname:'李灵黛',score:200,avatar:'sdkfjs.png',isCertify:'N',school:'南京财经大学',readCount:80,jobType[{id:1,name:'销售'},{id:2,name:'临时工'}]},{xxx},{xxx}]}`
 
 <table>
     <tr>
