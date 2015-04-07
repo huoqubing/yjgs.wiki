@@ -313,7 +313,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,type:'been',content:'工作态度认真，按时完成公司的任务',author:{type:'merchant',id:1,name:'南京泰邦人力资源公司',avatar:'imgKey'},dateTime:'2015-04-01 10:00:00'},{id:2,type:'do',content:'老板人很好，合作很愉快',partner:{type:'merchant',id:1,name:'南京硕高信息技术有限公司',avatar:'imgKey'},dateTime:'2015-04-01 10:00:00'},{xxx}]}`
+> `{status:0,data:[{id:1,content:'工作态度认真，按时完成公司的任务',author:{type:'merchant',id:1,name:'南京泰邦人力资源公司',avatar:'imgKey'},createTime:'2015-04-01 10:00:00'},{id:2,content:'老板人很好，合作很愉快',author:{type:'merchant',id:1,name:'南京硕高信息技术有限公司',avatar:'imgKey'},createTime:'2015-04-01 10:00:00'},{xxx}]}`
 
 <table>
     <tr>
