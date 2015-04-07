@@ -180,7 +180,7 @@
         <td>多个以逗号分隔</td>
     </tr>
     <tr>
-        <td>endDate</td>
+        <td>endDateStr</td>
         <td>截止日期</td>
         <td>是</td>
         <td></td>
