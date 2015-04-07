@@ -5,7 +5,7 @@
 
 > `POST`
 
-> `{status:0,data:{id:1,name:'Tear团队',score:200,isCertify:'Y',avatar:'sfdlj.png',email:'youjiangongshe@qq.com',qq:'1234567',phone:'1391398888',address:'江苏南京市万达广场F座',contacts:'刘经理',memberCount:6,startupTime:'2013-08-08',description:'Tear团队是由员工和管理组成的一个共同体。',pics:[{id:1,imgKey:'sdkf.png',displayOrder:1},{xxx},{xxx}]}}`
+> `{status:0,msg:'成功'}`
 
 
 <table>
@@ -82,7 +82,7 @@
 
 > `POST`
 
-> `{status:0,data:{id:1,name:'Tear团队',score:200,isCertify:'Y',avatar:'sfdlj.png',email:'youjiangongshe@qq.com',qq:'1234567',contactInfo:'1391398888',address:'江苏南京市万达广场F座',contacts:'刘经理',memberCount:6,startupTime:'2013-08-08',description:'Tear团队是由员工和管理组成的一个共同体。',pics:[{id:1,imgKey:'sdkf.png',displayOrder:1},{xxx},{xxx}]}}`
+> `{status:0,data:{id:1,name:'Tear团队',score:200,isCertify:'Y',avatar:'sfdlj.png',email:'youjiangongshe@qq.com',qq:'1234567',contactInfo:'1391398888',address:'江苏南京市万达广场F座',contacts:'刘经理',memberCount:6,startupTime:'2013-08-08',description:'Tear团队是由员工和管理组成的一个共同体。',pics:[{id:1,url:'sdkf.png',displayOrder:1},{xxx},{xxx}]}}`
 
 <table>
     <tr>
@@ -545,7 +545,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>imgKey</td>
+        <td>url</td>
         <td>照片</td>
         <td>是</td>
         <td></td>
@@ -558,11 +558,11 @@
 
 > `/team/getPicList`
 
-> `imgKey字段为图片key值`
+> `url字段为图片key值`
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'10.1游玩',imgKey:'sfsd.png'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,title:'10.1游玩',url:'sfsd.png'},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -632,7 +632,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,name:'顾莫言',avatar:'imgKey'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,name:'顾莫言',avatar:'aaaa.png'},{xxx},{xxx}]}`
 
 <table>
     <tr>
