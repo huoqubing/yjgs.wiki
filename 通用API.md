@@ -47,7 +47,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,type:'web',imgKey:'abXdfj.png',displayOrder:1,url:'www.baidu.com'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,type:'web',picKey:'abXdfj.png',displayOrder:1,url:'www.baidu.com'},{xxx},{xxx}]}`
 
 <table>
     <tr>
