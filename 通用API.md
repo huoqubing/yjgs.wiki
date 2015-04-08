@@ -308,7 +308,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,name:'江苏',parentId:-1},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,name:'江苏',parentId:1},{xxx},{xxx}]}`
 
 <table>
     <tr>
@@ -321,7 +321,7 @@
         <td>parentId</td>
         <td>父级id</td>
         <td>是</td>
-        <td>省级可传-1</td>
+        <td>省级可传1</td>
     </tr>
 </table>
 
