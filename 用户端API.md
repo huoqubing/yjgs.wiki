@@ -1,4 +1,86 @@
 
+###### 更新个人信息
+
+> `/person/updateProfile`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>电话号码</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>realName</td>
+        <td>真实姓名</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>gender</td>
+        <td>性别</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>birthday</td>
+        <td>生日</td>
+        <td>是</td>
+        <td>yyyy-MM-dd</td>
+    </tr>    
+    <tr>
+        <td>contactInfo</td>
+        <td>电话</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>email</td>
+        <td>邮箱</td>
+        <td>是</td>
+        <td></td>
+    </tr>                
+</table>
+
+***
+
+
+###### 获取个人信息
+
+> `/team/getProfile`
+
+> `POST`
+
+> `{status:0,data:{id:1,realName:'王小二',score:200,avatar:'sfdlj.png',email:'youjiangongshe@qq.com',birthday:'2013-08-08',gender:'男',phone:'1381388888'}}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>电话号码</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+</table>
+
+***
+
 ###### 获取简历详情
 
 > `/person/getCVDetail`
