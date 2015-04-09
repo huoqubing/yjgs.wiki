@@ -492,6 +492,18 @@
         <td>student(学生兼职),team(团队兼职),characteristic(特色兼职),senior(高端兼职)</td>
     </tr>
     <tr>
+        <td>longitude</td>
+        <td>经度</td>
+        <td>否</td>
+        <td></td>
+    </tr> 
+    <tr>
+        <td>latitude</td>
+        <td>纬度</td>
+        <td>否</td>
+        <td></td>
+    </tr> 
+    <tr>
         <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
@@ -877,6 +889,18 @@
         <td>智能排序</td>
         <td>否</td>
         <td>distance(离我最近),time(发布时间)</td>
+    </tr> 
+    <tr>
+        <td>longitude</td>
+        <td>经度</td>
+        <td>否</td>
+        <td></td>
+    </tr> 
+    <tr>
+        <td>latitude</td>
+        <td>纬度</td>
+        <td>否</td>
+        <td></td>
     </tr> 
     <tr>
         <td>pageSize</td>
