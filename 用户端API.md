@@ -70,7 +70,7 @@
         <td></td>
     </tr>  
     <tr>
-        <td>jobType</td>
+        <td>jobTypeId</td>
         <td>求职意向</td>
         <td>是</td>
         <td>多个以逗号分隔</td>
@@ -118,7 +118,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>school</td>
+        <td>schoolId</td>
         <td>学校</td>
         <td>是</td>
         <td></td>
@@ -134,13 +134,7 @@
         <td>qq</td>
         <td>否</td>
         <td></td>
-    </tr>
-    <tr>
-        <td>phone</td>
-        <td>手机号</td>
-        <td>是</td>
-        <td></td>
-    </tr>  
+    </tr> 
     <tr>
         <td>introduce</td>
         <td>自我评价</td>
