@@ -61,7 +61,7 @@
         <td>startTime</td>
         <td>成立时间</td>
         <td>是</td>
-        <td></td>
+        <td>yyyy-MM-dd</td>
     </tr>   
     <tr>
         <td>description</td>
