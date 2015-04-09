@@ -1139,6 +1139,62 @@
 ***
 
 
+###### 更新系统设置
+
+> `/common/updateSetting`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>    
+    <tr>
+        <td>type</td>
+        <td>客户类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>sound</td>
+        <td>声音</td>
+        <td>否</td>
+        <td>默认N</td>
+    </tr>
+    <tr>
+        <td>shake</td>
+        <td>震动</td>
+        <td>否</td>
+        <td>默认N</td>
+    </tr>
+    <tr>
+        <td>push</td>
+        <td>推送</td>
+        <td>否</td>
+        <td>默认N</td>
+    </tr>
+    <tr>
+        <td>newMsgAlert</td>
+        <td>新消息提醒</td>
+        <td>否</td>
+        <td>默认N</td>
+    </tr>
+</table>
+
+***
+
+
 ###### 更新是否提醒每天签到
 
 > `/common/updateSignInAlertStatus`
