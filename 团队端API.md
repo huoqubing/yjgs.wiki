@@ -174,7 +174,7 @@
         <td></td>
     </tr>  
     <tr>
-        <td>jobType</td>
+        <td>jobTypeId</td>
         <td>类型id</td>
         <td>是</td>
         <td>多个以逗号分隔</td>
@@ -216,7 +216,7 @@
         <td>默认 日/结</td>
     </tr>
     <tr>
-        <td>jobTag</td>
+        <td>jobTagId</td>
         <td>标签id</td>
         <td>否</td>
         <td>多个以逗号分隔</td>
