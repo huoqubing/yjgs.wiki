@@ -1106,6 +1106,39 @@
 
 ***
 
+
+###### 我的系统设置
+
+> `/common/mySetting`
+
+> `POST`
+
+> `{status:0,data:{sound:'Y',shake:'Y',push:'N',newMsgAlert:'N',alertSignIn:'Y'}}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>    
+    <tr>
+        <td>type</td>
+        <td>客户类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+</table>
+
+***
+
+
 ###### 更新是否提醒每天签到
 
 > `/common/updateSignInAlertStatus`
