@@ -546,7 +546,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>imgKey</td>
+        <td>url</td>
         <td>照片</td>
         <td>是</td>
         <td></td>
@@ -563,7 +563,7 @@
 
 > `POST`
 
-> `{status:0,data:[{id:1,title:'10.1游玩',imgKey:'sdfsd.png'},{xxx},{xxx}]}`
+> `{status:0,data:[{id:1,title:'10.1游玩',url:'sdfsd.png'},{xxx},{xxx}]}`
 
 <table>
     <tr>
