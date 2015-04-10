@@ -982,13 +982,13 @@
     <tr>
         <td>clientType</td>
         <td>客户端类型</td>
-        <td>是</td>
+        <td>否</td>
         <td>ios6/ios7/android</td>
     </tr> 
     <tr>
         <td>version</td>
         <td>当前版本</td>
-        <td>是</td>
+        <td>否</td>
         <td></td>
     </tr>       
 </table>
