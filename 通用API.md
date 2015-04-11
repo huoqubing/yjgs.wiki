@@ -32,7 +32,7 @@
     <tr>
         <td>clientType</td>
         <td>客户端类型</td>
-        <td>是</td>
+        <td>否</td>
         <td>android/ios6/ios7</td>
     </tr>
 </table>
