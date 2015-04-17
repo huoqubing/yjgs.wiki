@@ -213,7 +213,7 @@
         <td>chargeType</td>
         <td>结算类型</td>
         <td>否</td>
-        <td>默认 日/结</td>
+        <td></td>
     </tr>
     <tr>
         <td>jobTagId</td>
