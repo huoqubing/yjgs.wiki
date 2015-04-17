@@ -425,3 +425,35 @@
 </table>
 
 ***
+
+
+###### 删除评论
+
+> `/person/deleteComment`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>电话号码</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>commentId</td>
+        <td>评论id</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+</table>
+
+***
