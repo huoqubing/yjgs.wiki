@@ -1050,6 +1050,56 @@
 
 ***
 
+
+###### 保存评价
+
+> `/common/saveComment`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>  
+    <tr>
+        <td>type</td>
+        <td>客户类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr>
+    <tr>
+        <td>toType</td>
+        <td>被评论人类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)/person(个人)</td>
+    </tr> 
+    <tr>
+        <td>toId</td>
+        <td>被评论人id</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>content</td>
+        <td>内容</td>
+        <td>是</td>
+        <td></td>
+    </tr>            
+</table>
+
+***
+
 ###### 给我们评价
 
 > `/common/commentUS`
