@@ -631,7 +631,7 @@
 
 > `POST`
 
-> `{status:0,data:{id:1,poster:{id:1,type:'merchant',name:'南京硕高科技有限公司',score:'200',level:'1',avatar:'a.png'},jobTag:[{id:1,code:'student',name:'学生兼职',color:'blue'},{id:2,code:'society',name:'社会兼职',color:'yellow'}],title:'急招兼职律师',jobType:{Id:1,name:'礼仪',color:'red'},regionId:1,regionName:'建邺区',endDate:'2015-04-01',readCount:80,needCount:6,salary:'120',salaryUnit:'元/时',description:'做事认真负责，服从管理',address:'南京河西万达广场F座',longitude:'30.132',latitude:'120.233',contacts:'高经理',contactInfo:'1391398888',contactEmail:'hujbn@163.com'}}`
+> `{status:0,data:{id:1,poster:{id:1,type:'merchant',name:'南京硕高科技有限公司',score:'200',level:'1',avatar:'a.png',phone:'13813888888'},jobTag:[{id:1,code:'student',name:'学生兼职',color:'blue'},{id:2,code:'society',name:'社会兼职',color:'yellow'}],title:'急招兼职律师',jobType:{Id:1,name:'礼仪',color:'red'},regionId:1,regionName:'建邺区',endDate:'2015-04-01',readCount:80,needCount:6,salary:'120',salaryUnit:'元/时',description:'做事认真负责，服从管理',address:'南京河西万达广场F座',longitude:'30.132',latitude:'120.233',contacts:'高经理',contactInfo:'1391398888',contactEmail:'hujbn@163.com'}}`
 
 
 <table>
