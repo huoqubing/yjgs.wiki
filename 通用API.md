@@ -1155,7 +1155,7 @@
 
 > `POST`
 
-> `{status:0,data:{score:450,haveSignIn:55889,continueDays:3}}`
+> `{status:0,data:{score:450,level:'4',haveSignIn:55889,continueDays:3}}`
 
 <table>
     <tr>
