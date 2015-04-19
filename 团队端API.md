@@ -82,7 +82,7 @@
 
 > `POST`
 
-> `{status:0,data:{id:1,name:'Tear团队',score:200,isCertify:'Y',avatar:'sfdlj.png',email:'youjiangongshe@qq.com',qq:'1234567',contactInfo:'1391398888',address:'江苏南京市万达广场F座',contacts:'刘经理',memberCount:6,startupTime:'2013-08-08',description:'Tear团队是由员工和管理组成的一个共同体。',pics:[{id:1,url:'sdkf.png',displayOrder:1},{xxx},{xxx}]}}`
+> `{status:0,data:{id:1,name:'Tear团队',score:200,level:'2',isCertify:'Y',avatar:'sfdlj.png',email:'youjiangongshe@qq.com',qq:'1234567',contactInfo:'1391398888',address:'江苏南京市万达广场F座',contacts:'刘经理',memberCount:6,startupTime:'2013-08-08',description:'Tear团队是由员工和管理组成的一个共同体。',pics:[{id:1,url:'sdkf.png',displayOrder:1},{xxx},{xxx}]}}`
 
 <table>
     <tr>
