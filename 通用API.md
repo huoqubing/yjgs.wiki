@@ -850,7 +850,7 @@
 
 > `POST`
 
-> `{status:0,data:[{ownerType:'person',ownerId:2,nickname:'小黛',score:200,avatar:'sdkfjs.png',isCertify:'N',school:'南京财经大学',readCount:80,jobType[{id:1,name:'销售'},{id:2,name:'临时工'}]},{xxx},{xxx}]}`
+> `{status:0,data:[{ownerType:'person',ownerId:2,ownerPhone:'13813888888',nickname:'小黛',score:200,level:'1',avatar:'sdkfjs.png',isCertify:'N',school:'南京财经大学',readCount:80,jobType[{id:1,name:'销售'},{id:2,name:'临时工'}]},{xxx},{xxx}]}`
 
 
 <table>
