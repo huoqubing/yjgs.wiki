@@ -62,7 +62,7 @@
 
 > `POST`
 
-> `{status:0,data:{id:1,realName:'王小二',score:200,avatar:'sfdlj.png',email:'youjiangongshe@qq.com',birthday:'2013-08-08',gender:'男',phone:'1381388888'}}`
+> `{status:0,data:{id:1,realName:'王小二',score:200,level:'2',avatar:'sfdlj.png',email:'youjiangongshe@qq.com',birthday:'2013-08-08',gender:'男',phone:'1381388888'}}`
 
 <table>
     <tr>
