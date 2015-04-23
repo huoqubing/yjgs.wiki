@@ -58,7 +58,7 @@
 
 ###### 获取个人信息
 
-> `/team/getProfile`
+> `/person/getProfile`
 
 > `POST`
 
