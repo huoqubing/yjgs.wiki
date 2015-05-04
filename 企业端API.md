@@ -207,7 +207,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>jobTag</td>
+        <td>jobTagId</td>
         <td>标签id</td>
         <td>否</td>
         <td>多个以逗号分隔</td>
