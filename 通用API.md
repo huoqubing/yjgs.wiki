@@ -1586,7 +1586,7 @@
 
 > `POST`
 
-> `{status:0,msg:'成功'}`
+> `{"status":"0","msg":"成功","data":[{"content":"test","id":16,"recepientPhone":"17768055793","sendTime":1433508854991,"senderPhone":"13916283945"}]}`
 
 <table>
     <tr>
@@ -1671,7 +1671,7 @@
 
 > `POST`
 
-> `{"status":"0","msg":"成功","data":""}`
+> `{"status":"0","msg":"成功"}`
 
 <table>
     <tr>
@@ -1702,6 +1702,8 @@
 > `POST`
 
 > `{"status":"0","msg":"成功","data":{"rows":2}}`
+
+返回值中 rows 表示删除掉的行数
 
 <table>
     <tr>
