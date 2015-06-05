@@ -1544,3 +1544,87 @@
 > `返回文件流`
 
 ***
+###### 发送留言
+
+> `/common/sendMessage`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td>消息发送者手机号</td>
+    </tr>    
+    <tr>
+        <td>recepientPhone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td>消息接收者手机号</td>
+    </tr>
+    <tr>
+        <td>content</td>
+        <td>留言内容</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+</table>
+
+***
+###### 获取留言
+
+> `/common/retrieveMessage`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td>当前用户手机号</td>
+    </tr>    
+    <tr>
+        <td>senderPhone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td>消息发送者手机号</td>
+    </tr>
+    <tr>
+        <td>sendTime</td>
+        <td>留言时间</td>
+        <td>否</td>
+        <td>毫秒值表示的时间戳，接口只返回该时间之后的留言，不带该属性时，从第一条留言开始返回</td>
+    </tr>
+    <tr>
+        <td>pageSize</td>
+        <td>分页大小</td>
+        <td>否</td>
+        <td>默认取10</td>
+    </tr>
+   <tr>
+        <td>page</td>
+        <td>页号</td>
+        <td>否</td>
+        <td>默认取第一页</td>
+    </tr>
+</table>
+
+***
