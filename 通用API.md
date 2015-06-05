@@ -703,6 +703,51 @@
 
 ***
 
+###### 收藏团队/个人
+
+> `/common/saveFavorite`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>用户类型</td>
+        <td>是</td>
+        <td>merchant(企业)/team(团体)</td>
+    </tr>
+    <tr>
+        <td>favoriteType</td>
+        <td>收藏类型</td>
+        <td>是</td>
+        <td>person(个人)/team(团体)</td>
+    </tr>
+    <tr>
+        <td>itemId</td>
+        <td>收藏项目的id</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+                   
+</table>
+
+***
+
 ###### 申请兼职
 
 > `/common/applyJob`
