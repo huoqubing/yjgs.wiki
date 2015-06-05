@@ -624,3 +624,69 @@
 </table>
 
 ***
+###### 企业第三方登录绑定
+
+> `/merchant/thirdPartyBind`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>电话号码</td>
+        <td>是</td>
+        <td>待绑定的手机号码</td>
+    </tr>
+    <tr>
+        <td>thirdPartyType</td>
+        <td>第三方登录类型</td>
+        <td>是</td>
+        <td>如，qq,weibo,weixin等</td>
+    </tr>
+    <tr>
+        <td>uniqueId</td>
+        <td>第三方登录唯一Id</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+</table>
+
+***
+###### 企业第三方登录
+
+> `/merchant/thirdPartyLogin`
+
+> `POST`
+
+> `{status:0,msg:'成功'}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>thirdPartyType</td>
+        <td>第三方登录类型</td>
+        <td>是</td>
+        <td>如，qq,weibo,weixin等</td>
+    </tr>
+    <tr>
+        <td>uniqueId</td>
+        <td>第三方登录唯一Id</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+</table>
+
+***
