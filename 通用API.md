@@ -1628,3 +1628,101 @@
 </table>
 
 ***
+###### 获取留言条数
+
+> `/common/getMsgCount`
+
+> `POST`
+
+> `{"status":"0","msg":"成功","data":{"msgcout":2}}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td>当前用户手机号</td>
+    </tr>    
+    <tr>
+        <td>senderPhone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td>消息发送者手机号</td>
+    </tr>
+    <tr>
+        <td>sendTime</td>
+        <td>留言时间</td>
+        <td>否</td>
+        <td>毫秒值表示的时间戳，接口只返回该时间之后的留言条数，不带该属性时，返回所有留言条数</td>
+    </tr>
+ </table>
+
+***
+
+###### 删除单条消息
+
+> `/common/deleteMessage`
+
+> `POST`
+
+> `{"status":"0","msg":"成功","data":""}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td>当前用户手机号</td>
+    </tr>    
+    <tr>
+        <td>mId</td>
+        <td>留言id</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+ </table>
+
+***
+###### 清除与某用户的所有留言
+
+> `/common/purgeMessage`
+
+> `POST`
+
+> `{"status":"0","msg":"成功","data":{"rows":2}}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td>当前用户手机号</td>
+    </tr>    
+    <tr>
+        <td>senderPhone</td>
+        <td>手机号</td>
+        <td>是</td>
+        <td>对方手机号</td>
+    </tr>
+ </table>
+
+***
+
