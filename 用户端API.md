@@ -117,7 +117,7 @@
 
 ###### 保存或更新简历
 
-> `保存或更新简历，cvId存在则为更新，否则保存`
+> `保存或更新简历
 
 > `/person/saveOrUpdateCV`
 
@@ -139,12 +139,6 @@
         <td>是</td>
         <td></td>
     </tr>
-    <tr>
-        <td>cvId</td>
-        <td>简历id</td>
-        <td>否</td>
-        <td></td>
-    </tr>    
     <tr>
         <td>freeTime</td>
         <td>空闲时间表</td>
