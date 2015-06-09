@@ -327,6 +327,31 @@
 
 ***
 
+###### 获取区域ID
+
+> `/common/getRegionId`
+
+> `POST`
+
+> `{"status":"0","msg":"成功","data":{"regionId":109}}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>regionName</td>
+        <td>城市名称</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+</table>
+
+***
+
 ###### 获取hot城市列表
 
 > `/common/getHotCityList`
@@ -1695,4 +1720,3 @@
  </table>
 
 ***
-
