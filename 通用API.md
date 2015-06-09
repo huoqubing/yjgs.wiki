@@ -1604,7 +1604,7 @@
     <tr>
         <td>senderPhone</td>
         <td>手机号</td>
-        <td>是</td>
+        <td>否</td>
         <td>消息发送者手机号</td>
     </tr>
     <tr>
@@ -1652,7 +1652,7 @@
     <tr>
         <td>senderPhone</td>
         <td>手机号</td>
-        <td>是</td>
+        <td>否</td>
         <td>消息发送者手机号</td>
     </tr>
     <tr>
@@ -1691,38 +1691,6 @@
         <td>留言id</td>
         <td>是</td>
         <td></td>
-    </tr>
- </table>
-
-***
-###### 清除与某用户的所有留言
-
-> `/common/purgeMessage`
-
-> `POST`
-
-> `{"status":"0","msg":"成功","data":{"rows":2}}`
-
-返回值中 rows 表示删除掉的行数
-
-<table>
-    <tr>
-        <th>名称</th>
-        <th>描述</th>
-        <th>必填</th>
-        <th>备注</th>
-    </tr>
-    <tr>
-        <td>phone</td>
-        <td>手机号</td>
-        <td>是</td>
-        <td>当前用户手机号</td>
-    </tr>    
-    <tr>
-        <td>senderPhone</td>
-        <td>手机号</td>
-        <td>是</td>
-        <td>对方手机号</td>
     </tr>
  </table>
 
