@@ -690,3 +690,48 @@
 </table>
 
 ***
+
+###### 我的评价
+
+> `/person/myCommentList`
+
+> `avatar字段为 图片key值`
+
+> `POST`
+
+> `{status:0,data:[{id:1,content:'工作态度认真，按时完成公司的任务',author:{type:'merchant',id:1,name:'南京泰邦人力资源公司',avatar:'imgKey'},createTime:'2015-04-01 10:00:00'},{id:2,content:'老板人很好，合作很愉快',author:{type:'merchant',id:1,name:'南京硕高信息技术有限公司',avatar:'imgKey'},createTime:'2015-04-01 10:00:00'},{xxx}]}`
+
+<table>
+    <tr>
+        <th>名称</th>
+        <th>描述</th>
+        <th>必填</th>
+        <th>备注</th>
+    </tr>
+    <tr>
+        <td>phone</td>
+        <td>电话号码</td>
+        <td>是</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>评论类型</td>
+        <td>是</td>
+        <td>可选项，been: 被评价, do: 评价</td>
+    </tr>
+    <tr>
+        <td>pageSize</td>
+        <td>分页</td>
+        <td>否</td>
+        <td>默认 10</td>
+    </tr>
+    <tr>
+        <td>page</td>
+        <td>分页</td>
+        <td>否</td>
+        <td>默认 1</td>
+    </tr> 
+</table>
+
+***
