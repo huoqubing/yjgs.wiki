@@ -87,6 +87,8 @@
 
 > `avatar字段 为头像图片key值`
 
+> `如果存在cvId，则获取cvId指定的简历。否则获取phone对于用户的默认简历`
+
 > `POST`
 
 > `{status:0,data:[{ownerType:'person',ownerId:2,ownerPhone:'1381388888',nickname:'王二丫',gender:'女',realName:'李灵黛',email:'youjiangongshe@qq.com',qq:'1234567',phone:'1391398888',age:22,height:165,regionName:'江苏 南京',score:200,level:'2',avatar:'sdfsdf.png',isCertify:'N',schoolName:'南京大学',jobType[{id:1,name:'销售'},{id:2,name:'临时工'}]},{xxx},{xxx}],introduce:'工作积极认真，细心负责，熟练运用办公软件...',experience:'本人自毕业以来曾在手机店担任营业员...'}`
@@ -108,7 +110,7 @@
     <tr>
         <td>cvId</td>
         <td>简历id</td>
-        <td>是</td>
+        <td>否</td>
         <td></td>
     </tr>
 </table>
