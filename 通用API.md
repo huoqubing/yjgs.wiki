@@ -529,6 +529,12 @@
         <td></td>
     </tr> 
     <tr>
+        <td>title</td>
+        <td>标题</td>
+        <td>否</td>
+        <td></td>
+    </tr> 
+    <tr>
         <td>pageSize</td>
         <td>分页</td>
         <td>否</td>
